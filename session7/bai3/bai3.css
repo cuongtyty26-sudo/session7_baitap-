@@ -1,0 +1,20 @@
+.thecha{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.thecon{
+    width: calc(
+        25% - 30px    );
+    height: 60px;
+    color: white;
+    background-color: blue; 
+    text-align: center;
+    line-height: 60px;
+    border-radius: 3px;
+}
+
+.dacbiet {
+   width: calc(50% - 30px);
+}
